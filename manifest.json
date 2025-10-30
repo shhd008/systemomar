@@ -1,0 +1,43 @@
+{
+  "name": "نظام إدارة الحضور 2025",
+  "short_name": "إدارة الحضور",
+  "description": "نظام متقدم لإدارة حضور الطلاب مع نظام المواعيد المتعددة",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e8f5e9",
+  "theme_color": "#2e7d32",
+  "orientation": "any",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "shortcuts": [
+    {
+      "name": "تسجيل الحضور",
+      "short_name": "حضور",
+      "description": "صفحة تسجيل الحضور السريع",
+      "url": "/?page=main",
+      "icons": [{ "src": "icons/icon-512x512.png", "sizes": "512x512" }]
+    },
+    {
+      "name": "معلومات الطلاب",
+      "short_name": "طلاب",
+      "description": "إدارة معلومات الطلاب",
+      "url": "/?page=student-info",
+      "icons": [{ "src": "icons/icon-512x512.png", "sizes": "512x512" }]
+    }
+  ]
+}
